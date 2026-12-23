@@ -1,5 +1,5 @@
 # CATopalian JS State DOM 2D Top Down Game World v0.1.0
-A very easy JavaScript Game Engine that is based entirely on Document Object Model Design for ease of use. A beginner-friendly 2D top-down game world in pure vanilla JavaScript using direct DOM manipulation, no frameworks, no hidden arrays. Features WASD movement, foot-based mass collisions, Y-depth sorting, terrain speeds (road, grass, snow, sand), and independent character minds with live thought bubbles.
+A very easy JavaScript Game Engine that is based entirely on Document Object Model Design for ease of use. A beginner-friendly 2D top-down game world in pure vanilla JavaScript using direct DOM manipulation. Features WASD movement, foot-based mass collisions, Y-depth sorting, terrain speeds (road, grass, snow, sand), and independent character minds with live thought bubbles.
 
 ---
 
